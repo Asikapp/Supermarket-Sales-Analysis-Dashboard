@@ -17,3 +17,5 @@ The main objective of this project is to transform raw supermarket sales data in
 * Customer rating analysis
 * Sales trends and overall business performance
 
+
+[Supermarket Sales Dashboard](supermarket-dashboard.png)
